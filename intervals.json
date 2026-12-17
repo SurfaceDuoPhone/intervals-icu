@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:11:33.649816",
+  "generated_at": "2026-12-17T14:16:50.092346",
   "version": "3.112",
   "script_hash": "7a9d3a6663ba",
   "scan_hours": 72,
@@ -1034,6 +1034,25 @@
           "zone": 2,
           "training_load": 3.3660707,
           "decoupling": -17.970997
+        }
+      ]
+    },
+    {
+      "activity_id": "i223887266",
+      "date": "2026-12-17",
+      "type": "Ride",
+      "name": "Lehrte Radfahren",
+      "interval_summary": [
+        "1x 11m33s 127bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "693s@127bpm",
+          "duration_secs": 693,
+          "avg_hr": 127,
+          "max_hr": 147,
+          "zone": 2
         }
       ]
     }
