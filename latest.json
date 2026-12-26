@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-26T03:10:26.207454",
+    "last_updated": "2026-12-26T09:47:35.752337",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -417,10 +417,10 @@
       }
     },
     "current_metrics": {
-      "weight_kg": 81.2,
+      "weight_kg": 79.7,
       "display": {
         "weight": {
-          "value": 81.2,
+          "value": 79.7,
           "unit": "kg"
         }
       },
@@ -439,8 +439,8 @@
       "hydration": null,
       "spO2": 95.0,
       "blood_glucose": null,
-      "systolic": 126,
-      "diastolic": 71,
+      "systolic": 122,
+      "diastolic": 68,
       "baevsky_si": null,
       "lactate": null,
       "respiration": 16.0,
@@ -457,27 +457,27 @@
       "readiness": null
     },
     "weight": {
-      "weight_latest_kg": 81.2,
-      "weight_latest_date": "2026-12-25",
-      "wkg_current": 2.29,
+      "weight_latest_kg": 79.7,
+      "weight_latest_date": "2026-12-26",
+      "wkg_current": 2.33,
       "wkg_ftp_source": "tested",
       "ftp_setting_date": "2026-10-08",
       "wkg_block_start": 2.35,
-      "wkg_block_end": 2.29,
-      "wkg_block_delta": -0.06,
-      "weight_7d_avg_kg": 80.9,
-      "weight_28d_slope_kg_per_week": 0.164,
+      "wkg_block_end": 2.33,
+      "wkg_block_delta": -0.02,
+      "weight_7d_avg_kg": 80.7,
+      "weight_28d_slope_kg_per_week": 0.168,
       "display": {
         "weight_latest": {
-          "value": 81.2,
+          "value": 79.7,
           "unit": "kg"
         },
         "weight_7d_avg": {
-          "value": 80.9,
+          "value": 80.7,
           "unit": "kg"
         },
         "weight_28d_slope_per_week": {
-          "value": 0.164,
+          "value": 0.168,
           "unit": "kg/week"
         }
       }
@@ -687,56 +687,56 @@
           "start": "2026-11-15",
           "end": "2026-12-26"
         },
-        "weight_kg": 81.2,
+        "weight_kg": 79.7,
         "weight_source": "wellness_recent",
         "cycling": {
           "anchors": {
             "300s": {
               "actual_watts": 234,
-              "actual_wpkg": 2.88,
+              "actual_wpkg": 2.94,
               "actual_hr": 153,
               "pct_lthr": 102.0,
               "source": "observed_outdoor",
               "coggan_watts": 197,
-              "coggan_wpkg": 2.43,
+              "coggan_wpkg": 2.47,
               "cp_model_watts": 249,
-              "cp_model_wpkg": 3.07,
+              "cp_model_wpkg": 3.12,
               "model_divergence_pct": -6.0
             },
             "600s": {
               "actual_watts": 220,
-              "actual_wpkg": 2.71,
+              "actual_wpkg": 2.76,
               "actual_hr": 151,
               "pct_lthr": 100.7,
               "source": "observed_outdoor",
               "coggan_watts": 180,
-              "coggan_wpkg": 2.22,
+              "coggan_wpkg": 2.26,
               "cp_model_watts": 217,
-              "cp_model_wpkg": 2.67,
+              "cp_model_wpkg": 2.72,
               "model_divergence_pct": 1.4
             },
             "1200s": {
               "actual_watts": 209,
-              "actual_wpkg": 2.57,
+              "actual_wpkg": 2.62,
               "actual_hr": 149,
               "pct_lthr": 99.3,
               "source": "observed_outdoor",
               "coggan_watts": 173,
-              "coggan_wpkg": 2.13,
+              "coggan_wpkg": 2.17,
               "cp_model_watts": 202,
-              "cp_model_wpkg": 2.49,
+              "cp_model_wpkg": 2.53,
               "model_divergence_pct": 3.5
             },
             "1800s": {
               "actual_watts": 202,
-              "actual_wpkg": 2.49,
+              "actual_wpkg": 2.53,
               "actual_hr": 148,
               "pct_lthr": 98.7,
               "source": "observed_outdoor",
               "coggan_watts": 167,
-              "coggan_wpkg": 2.06,
+              "coggan_wpkg": 2.1,
               "cp_model_watts": 196,
-              "cp_model_wpkg": 2.41,
+              "cp_model_wpkg": 2.46,
               "model_divergence_pct": 3.1
             },
             "3600s": {
@@ -746,9 +746,9 @@
               "pct_lthr": null,
               "source": null,
               "coggan_watts": 160,
-              "coggan_wpkg": 1.97,
+              "coggan_wpkg": 2.01,
               "cp_model_watts": 191,
-              "cp_model_wpkg": 2.35,
+              "cp_model_wpkg": 2.4,
               "model_divergence_pct": null
             },
             "5400s": {
@@ -758,9 +758,9 @@
               "pct_lthr": null,
               "source": null,
               "coggan_watts": 153,
-              "coggan_wpkg": 1.88,
+              "coggan_wpkg": 1.92,
               "cp_model_watts": 189,
-              "cp_model_wpkg": 2.33,
+              "cp_model_wpkg": 2.37,
               "model_divergence_pct": null
             },
             "7200s": {
@@ -770,9 +770,9 @@
               "pct_lthr": null,
               "source": null,
               "coggan_watts": 145,
-              "coggan_wpkg": 1.79,
+              "coggan_wpkg": 1.82,
               "cp_model_watts": 189,
-              "cp_model_wpkg": 2.33,
+              "cp_model_wpkg": 2.37,
               "model_divergence_pct": null
             }
           },
@@ -848,7 +848,7 @@
     "p_max": 443,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-26T03:10:26.206520",
+    "calculation_timestamp": "2026-12-26T09:47:35.751541",
     "data_quality": {
       "hrv_data_points": 5,
       "rhr_data_points": 6,
@@ -3614,9 +3614,12 @@
     },
     {
       "date": "2026-12-26",
-      "weight_kg": null,
+      "weight_kg": 79.7,
       "display": {
-        "weight": null
+        "weight": {
+          "value": 79.7,
+          "unit": "kg"
+        }
       },
       "resting_hr": null,
       "hrv_rmssd": null,
@@ -3637,8 +3640,8 @@
       "hydration": null,
       "spO2": null,
       "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
+      "systolic": 122,
+      "diastolic": 68,
       "baevsky_si": null,
       "lactate": null,
       "respiration": null,
