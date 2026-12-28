@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-28T00:21:15.842849",
+    "last_updated": "2026-12-28T07:03:27.394431",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -108,14 +108,14 @@
       "hrv": {
         "status": "unavailable",
         "value": null,
-        "baseline_7d": 29.0,
+        "baseline_7d": 36.2,
         "delta_pct": null
       },
       "rhr": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 52.3,
-        "delta_bpm": null
+        "status": "amber",
+        "value": 56,
+        "baseline_7d": 52.9,
+        "delta_bpm": 3.1
       },
       "sleep": {
         "status": "unavailable",
@@ -129,7 +129,7 @@
       "ri": {
         "status": "unavailable",
         "value": null,
-        "value_yesterday": 0.48
+        "value_yesterday": 1.33
       },
       "tsb": {
         "status": "green",
@@ -138,9 +138,9 @@
     },
     "signal_summary": {
       "green": 2,
-      "amber": 0,
+      "amber": 1,
       "red": 0,
-      "unavailable": 4
+      "unavailable": 3
     },
     "phase_context": {
       "phase": "Build",
@@ -150,7 +150,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 2 green, 0 amber (threshold 3), 0 red. Note: 4 signals unavailable \u2014 limited data.",
+    "reason": "P3 green light. 2 green, 1 amber (threshold 3), 0 red.",
     "alarm_refs": []
   },
   "history": {
@@ -455,10 +455,10 @@
       "diastolic": 75,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": 18.0,
+      "respiration": 17.0,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 34,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -497,13 +497,13 @@
   },
   "derived_metrics": {
     "recovery_index": null,
-    "recovery_index_yesterday": 0.48,
-    "hrv_baseline_7d": 29.0,
-    "rhr_baseline_7d": 52.3,
-    "hrv_baseline_28d": 34.8,
-    "rhr_baseline_28d": 49.7,
+    "recovery_index_yesterday": 1.33,
+    "hrv_baseline_7d": 36.2,
+    "rhr_baseline_7d": 52.9,
+    "hrv_baseline_28d": 36.2,
+    "rhr_baseline_28d": 49.9,
     "latest_hrv": null,
-    "latest_rhr": null,
+    "latest_rhr": 56,
     "acwr": 0.86,
     "acwr_interpretation": "optimal",
     "monotony": 0.63,
@@ -860,10 +860,10 @@
     "p_max": 444,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-28T00:21:15.841911",
+    "calculation_timestamp": "2026-12-28T07:03:27.393517",
     "data_quality": {
       "hrv_data_points": 5,
-      "rhr_data_points": 6,
+      "rhr_data_points": 7,
       "activities_7d": 5,
       "activities_28d": 36,
       "planned_workouts_7d": 0,
@@ -3708,7 +3708,7 @@
         }
       },
       "resting_hr": 56,
-      "hrv_rmssd": 15.0,
+      "hrv_rmssd": 51.0,
       "hrv_sdnn": null,
       "sleep_hours": 7.15,
       "sleep_formatted": "7h9m",
@@ -3733,7 +3733,7 @@
       "respiration": 18.0,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 3006,
+      "steps": 3182,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3749,7 +3749,7 @@
       "display": {
         "weight": null
       },
-      "resting_hr": null,
+      "resting_hr": 56,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
       "sleep_hours": null,
@@ -3772,10 +3772,10 @@
       "diastolic": null,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": null,
+      "respiration": 17.0,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 34,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -3962,8 +3962,8 @@
     "total_training_formatted": "3h14m",
     "total_tss": 171,
     "activities_count": 5,
-    "avg_hrv": 29.0,
-    "avg_resting_hr": 52.3
+    "avg_hrv": 36.2,
+    "avg_resting_hr": 52.9
   },
   "race_calendar": {
     "next_race": null,
