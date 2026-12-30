@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:28:32.593458",
+  "generated_at": "2026-12-30T22:51:50.677809",
   "version": "3.112",
   "script_hash": "7a9d3a6663ba",
   "scan_hours": 72,
@@ -542,6 +542,52 @@
           "zone": 2,
           "training_load": 14.225598,
           "decoupling": -7.163327
+        }
+      ]
+    },
+    {
+      "activity_id": "i230094080",
+      "date": "2026-12-30",
+      "type": "VirtualRide",
+      "name": "Erholung",
+      "interval_summary": [
+        "1x 47m29s 158w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 456,
+          "avg_power": 126,
+          "max_power": 177,
+          "avg_hr": 93,
+          "max_hr": 104,
+          "avg_cadence": 61.164707,
+          "zone": 2,
+          "training_load": 6.541038,
+          "decoupling": 7.0218544
+        },
+        {
+          "type": "WORK",
+          "label": "2849s@158w69rpm",
+          "duration_secs": 2849,
+          "avg_power": 158,
+          "max_power": 210,
+          "avg_hr": 114,
+          "max_hr": 130,
+          "avg_cadence": 68.97609,
+          "zone": 3,
+          "training_load": 57.70889,
+          "decoupling": 7.541864
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_power": 168,
+          "max_power": 168,
+          "avg_hr": 129,
+          "max_hr": 129,
+          "avg_cadence": 71.0,
+          "zone": 4
         }
       ]
     }
