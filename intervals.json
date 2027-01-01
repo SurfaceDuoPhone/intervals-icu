@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:13:46.993666",
+  "generated_at": "2027-01-01T19:50:14.036350",
   "version": "3.112",
   "script_hash": "7a9d3a6663ba",
   "scan_hours": 72,
@@ -732,6 +732,27 @@
           "zone": 1,
           "training_load": 0.14417209,
           "decoupling": 100.0
+        }
+      ]
+    },
+    {
+      "activity_id": "i231037982",
+      "date": "2027-01-01",
+      "type": "VirtualRide",
+      "name": "Indoor-Radfahren",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2525,
+          "avg_power": 118,
+          "max_power": 263,
+          "avg_hr": 99,
+          "max_hr": 119,
+          "avg_cadence": 57.563805,
+          "zone": 2,
+          "training_load": 27.860163,
+          "decoupling": 4.064719
         }
       ]
     }
